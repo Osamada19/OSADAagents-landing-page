@@ -2160,6 +2160,15 @@
         .contact-demo { width: 100%; border-top: 1px solid rgba(255,255,255,.16); padding-top: 20px; margin-top: 6px; }
         .contact-demo p { color: #a3c2bd; font-size: 13px; margin: 0 0 10px; }
         .contact-demo-link { display: inline-block; color: #b6f5e5; font-size: 14px; font-weight: 700; padding: 5px 0; }
+        .agent-test-dialog { position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); margin: 0; width: min(420px, calc(100% - 32px)); max-height: calc(100vh - 32px); overflow: auto; padding: 30px; border: 1px solid rgba(125,211,192,.3); border-radius: 18px; background: #102522; color: #f3f8f7; box-shadow: 0 24px 80px rgba(0,0,0,.45); }
+        .agent-test-dialog::backdrop { background: rgba(3,12,11,.72); backdrop-filter: blur(4px); }
+        .agent-test-dialog h2 { margin: 0 32px 10px 0; font-size: 22px; line-height: 1.25; }
+        .agent-test-dialog p { margin: 0 0 22px; color: #bfd8d3; font-size: 14px; line-height: 1.6; }
+        .agent-test-dialog .agent-test-number { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 18px; border-radius: 10px; background: #b6f5e5; color: #102522; font-weight: 750; text-decoration: none; }
+        .agent-test-dialog .agent-test-number:hover { background: #d0fff3; }
+        .agent-test-dialog .agent-test-number:focus-visible, .agent-test-dialog-close:focus-visible { outline: 2px solid #7dd3c0; outline-offset: 4px; }
+        .agent-test-dialog-close { position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgba(255,255,255,.08); color: #fff; font-size: 22px; cursor: pointer; }
+        .contact-demo-link { border: 0; background: none; cursor: pointer; font: inherit; text-align: left; }
         @media (max-width: 720px) { .final-cta-actions { flex-basis: auto; } .contact-method { padding: 14px; } }
     </style>
 </head>
@@ -2181,7 +2190,7 @@
                     <button type="button" class="active" data-lang="en">EN</button>
                     <button type="button" data-lang="fr">FR</button>
                 </div>
-                <a class="button button-primary nav-cta" href="https://wa.me/212706613437" target="_blank" rel="noopener" data-copy="navCta">Test agent live</a>
+                <a class="button button-primary nav-cta" href="#agent-test-dialog" data-open-agent-test data-copy="navCta">Test agent live</a>
                 <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
                     <span></span>
                 </button>
@@ -2254,7 +2263,7 @@
                         <span class="demo-store-note" data-copy="demoStoreNote">Retail demo · ElectroMA. One example of a tailored assistant, not a limit on the businesses we serve.</span>
                     </div>
                     <div class="demo-cta-action">
-                        <a class="button button-primary" href="https://wa.me/212706613437?text=Hi" target="_blank" rel="noopener" data-copy="navCta">Test agent live</a>
+                        <a class="button button-primary" href="#agent-test-dialog" data-open-agent-test data-copy="navCta">Test agent live</a>
                     </div>
                 </div>
             </div>
@@ -2714,7 +2723,7 @@ Anything else I can help you with?</p></div>
                     <p class="contact-copy-status" role="status" aria-live="polite"></p>
                     <div class="contact-demo">
                         <p data-copy="contactDemoPrompt">Want to try the agent first?</p>
-                        <a class="contact-demo-link" href="https://wa.me/212706613437?text=Hi" target="_blank" rel="noopener"><span data-copy="ctaTestLive">Test the agent live</span><span aria-hidden="true"> →</span></a>
+                        <a class="contact-demo-link" href="#agent-test-dialog" data-open-agent-test><span data-copy="ctaTestLive">Test the agent live</span><span aria-hidden="true"> →</span></a>
                     </div>
                 </div>
             </div>
@@ -2745,6 +2754,13 @@ Anything else I can help you with?</p></div>
     </footer>
 
     <div class="toast" role="status" aria-live="polite"></div>
+
+    <dialog class="agent-test-dialog" id="agent-test-dialog" aria-labelledby="agent-test-title" aria-describedby="agent-test-description">
+        <button class="agent-test-dialog-close" type="button" data-close-agent-test data-aria-copy="agentTestDialogClose" aria-label="Close">×</button>
+        <h2 id="agent-test-title" data-copy="agentTestDialogTitle">The live agent is currently offline</h2>
+        <p id="agent-test-description" data-copy="agentTestDialogDescription">To request a test, message me on WhatsApp using this number:</p>
+        <a class="agent-test-number" data-agent-test-whatsapp href="https://wa.me/212678750917?text=I%20want%20to%20test%20the%20agent" target="_blank" rel="noopener">+212 678 750 917</a>
+    </dialog>
 
     <script>
         // Keep business inquiries separate from the live demo.
@@ -2873,6 +2889,10 @@ Anything else I can help you with?</p></div>
         "ctaWhatsapp": "WhatsApp",
         "ctaEmail": "Email",
         "ctaTestLive": "Test the agent live",
+        "agentTestDialogTitle": "The live agent is currently offline",
+        "agentTestDialogDescription": "To request a test, message me on WhatsApp using this number:",
+        "agentTestDialogClose": "Close dialog",
+        "agentTestMessage": "I want to test the agent",
         "footerDescription": "AI assistants for customer-facing businesses.",
         "footerNote": "Built for real customer conversations.",
         "playDemo": "Play demo video",
@@ -3040,6 +3060,10 @@ Anything else I can help you with?</p></div>
         "ctaWhatsapp": "WhatsApp",
         "ctaEmail": "Email",
         "ctaTestLive": "Tester l’agent en direct",
+        "agentTestDialogTitle": "L’agent en direct est actuellement hors ligne",
+        "agentTestDialogDescription": "Pour demander un test, écrivez-moi sur WhatsApp à ce numéro :",
+        "agentTestDialogClose": "Fermer la fenêtre",
+        "agentTestMessage": "Je souhaite tester l’agent",
         "footerDescription": "Des assistants IA pour les entreprises en contact avec leurs clients.",
         "footerNote": "Conçu pour de vraies conversations clients.",
         "playDemo": "Lire la vidéo de démo",
@@ -3176,6 +3200,7 @@ Anything else I can help you with?</p></div>
             });
             const message = encodeURIComponent(t.packageMessage);
             document.querySelector("[data-business-whatsapp]").href = BUSINESS_WHATSAPP + "?text=" + message;
+            document.querySelector("[data-agent-test-whatsapp]").href = BUSINESS_WHATSAPP + "?text=" + encodeURIComponent(t.agentTestMessage);
             const email = document.querySelector("[data-business-email]");
             email.hidden = !VERIFIED_BUSINESS_EMAIL;
             if (VERIFIED_BUSINESS_EMAIL) { email.href = "mailto:" + VERIFIED_BUSINESS_EMAIL + "?subject=" + encodeURIComponent(t.emailSubject) + "&body=" + message; }
@@ -3191,6 +3216,17 @@ Anything else I can help you with?</p></div>
                 lang = button.dataset.lang;
                 render();
             });
+        });
+        const agentTestDialog = document.getElementById("agent-test-dialog");
+        document.querySelectorAll("[data-open-agent-test]").forEach((trigger) => {
+            trigger.addEventListener("click", (event) => {
+                event.preventDefault();
+                agentTestDialog.showModal();
+            });
+        });
+        document.querySelector("[data-close-agent-test]").addEventListener("click", () => agentTestDialog.close());
+        agentTestDialog.addEventListener("click", (event) => {
+            if (event.target === agentTestDialog) agentTestDialog.close();
         });
         document.querySelector(".demo-play").addEventListener("click", () => {
             if (demoVideo.src) {
