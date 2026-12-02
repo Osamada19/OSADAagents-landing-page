@@ -1411,221 +1411,6 @@
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
         }
 
-        /* Pricing Section */
-        .pricing-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 28px;
-            max-width: 980px;
-            margin: 0 auto;
-            align-items: stretch;
-        }
-
-        .pricing-card {
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            padding: 44px 38px;
-            border-radius: 26px;
-            background: rgba(255, 255, 255, 0.88);
-            border: 1px solid var(--line);
-            backdrop-filter: blur(14px);
-            box-shadow: 0 10px 30px -4px rgba(12, 28, 34, 0.05);
-            transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-        }
-
-        .pricing-card:hover {
-            transform: translateY(-4px);
-            border-color: rgba(13, 148, 136, 0.4);
-            box-shadow: 0 20px 45px -8px rgba(13, 148, 136, 0.18);
-        }
-
-        .pricing-card.featured {
-            background: linear-gradient(140deg, #091b24 0%, #0e2b38 52%, #081720 100%);
-            border: 1px solid rgba(45, 212, 191, 0.35);
-            color: #ffffff;
-            box-shadow: 0 25px 65px -12px rgba(9, 26, 34, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
-        }
-
-        .pricing-card.featured:hover {
-            border-color: rgba(45, 212, 191, 0.6);
-            box-shadow: 0 30px 75px -10px rgba(13, 148, 136, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.15) inset;
-        }
-
-        .pricing-badge {
-            position: absolute;
-            top: 22px;
-            right: 24px;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 5px 12px;
-            border-radius: 999px;
-            background: rgba(13, 148, 136, 0.25);
-            border: 1px solid rgba(45, 212, 191, 0.4);
-            color: #5eead4;
-            font-size: 11px;
-            font-weight: 750;
-            letter-spacing: .05em;
-            text-transform: uppercase;
-        }
-
-        .pricing-header h3 {
-            font-size: 24px;
-            letter-spacing: -.03em;
-            font-weight: 800;
-            margin-bottom: 8px;
-        }
-
-        .pricing-card:not(.featured) .pricing-header h3 {
-            color: var(--ink);
-        }
-
-        .pricing-card.featured .pricing-header h3 {
-            color: #ffffff;
-        }
-
-        .pricing-desc {
-            font-size: 14px;
-            line-height: 1.55;
-            margin-bottom: 24px;
-        }
-
-        .pricing-card:not(.featured) .pricing-desc {
-            color: var(--muted);
-        }
-
-        .pricing-card.featured .pricing-desc {
-            color: #a4c4be;
-        }
-
-        .pricing-price-box {
-            padding: 20px 0;
-            border-top: 1px solid var(--line);
-            border-bottom: 1px solid var(--line);
-            margin-bottom: 28px;
-        }
-
-        .pricing-card.featured .pricing-price-box {
-            border-top-color: rgba(255, 255, 255, 0.1);
-            border-bottom-color: rgba(255, 255, 255, 0.1);
-        }
-
-        .pricing-price {
-            display: flex;
-            align-items: baseline;
-            gap: 6px;
-        }
-
-        .pricing-amount {
-            font-size: 42px;
-            font-weight: 800;
-            letter-spacing: -.04em;
-            line-height: 1;
-        }
-
-        .pricing-period {
-            font-size: 14px;
-            font-weight: 600;
-        }
-
-        .pricing-card:not(.featured) .pricing-amount {
-            color: var(--ink);
-        }
-
-        .pricing-card:not(.featured) .pricing-period {
-            color: var(--muted);
-        }
-
-        .pricing-card.featured .pricing-amount {
-            color: #ffffff;
-        }
-
-        .pricing-card.featured .pricing-period {
-            color: #9cb6b1;
-        }
-
-        .pricing-setup {
-            display: inline-block;
-            margin-top: 8px;
-            font-size: 13px;
-            font-weight: 650;
-        }
-
-        .pricing-card:not(.featured) .pricing-setup {
-            color: var(--accent);
-        }
-
-        .pricing-card.featured .pricing-setup {
-            color: #5eead4;
-        }
-
-        .pricing-features {
-            list-style: none;
-            padding: 0;
-            margin: 0 0 32px;
-            display: flex;
-            flex-direction: column;
-            gap: 13px;
-            flex-grow: 1;
-        }
-
-        .pricing-feature {
-            display: flex;
-            align-items: flex-start;
-            gap: 12px;
-            font-size: 13.5px;
-            line-height: 1.5;
-        }
-
-        .pricing-feature-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 18px;
-            height: 18px;
-            border-radius: 50%;
-            background: rgba(13, 148, 136, 0.15);
-            color: var(--accent);
-            font-size: 11px;
-            font-weight: 800;
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        .pricing-card.featured .pricing-feature-icon {
-            background: rgba(45, 212, 191, 0.2);
-            color: #5eead4;
-        }
-
-        .pricing-card:not(.featured) .pricing-feature {
-            color: var(--ink-secondary);
-        }
-
-        .pricing-card.featured .pricing-feature {
-            color: #d1e5e1;
-        }
-
-        .pricing-action .button {
-            width: 100%;
-            min-height: 48px;
-            font-size: 14px;
-        }
-
-        .pricing-disclaimers {
-            max-width: 820px;
-            margin: 36px auto 0;
-            padding: 20px 24px;
-            border-radius: 16px;
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.18);
-            backdrop-filter: blur(8px);
-            font-size: 12.5px;
-            line-height: 1.6;
-            text-align: center;
-        }
-
         /* Trust & Reliability */
         .trust-grid {
             display: grid;
@@ -1785,60 +1570,6 @@
             line-height: 1.65;
         }
 
-        /* Billing Section */
-        .billing-card {
-            max-width: 980px;
-            margin: 0 auto;
-            padding: 38px 44px;
-            border-radius: 24px;
-            background: rgba(255, 255, 255, 0.88);
-            border: 1px solid var(--line);
-            backdrop-filter: blur(12px);
-            box-shadow: 0 10px 30px -4px rgba(12, 28, 34, 0.04);
-        }
-
-        .billing-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 24px;
-            margin-top: 24px;
-        }
-
-        .billing-item {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-        }
-
-        .billing-item-num {
-            font-size: 11px;
-            font-weight: 800;
-            color: var(--accent);
-            letter-spacing: .08em;
-            text-transform: uppercase;
-        }
-
-        .billing-item h4 {
-            font-size: 15px;
-            font-weight: 750;
-            color: var(--ink);
-            margin: 0;
-            letter-spacing: -.02em;
-        }
-
-        .billing-item p {
-            font-size: 13px;
-            line-height: 1.55;
-            color: var(--muted);
-            margin: 0;
-        }
-
-        .future-niches-note {
-            margin-top: 20px;
-            font-size: 13px;
-            font-weight: 550;
-        }
-
         .hero-copy,
         .hero-note,
         .section-subtitle,
@@ -1847,7 +1578,6 @@
         .capability-intro p,
         .conversation-intro p,
         .demo-meta p,
-        .pricing-disclaimers,
         .future-niches-note {
             color: rgba(255, 255, 255, 0.88);
         }
@@ -1867,16 +1597,7 @@
                 grid-template-columns: repeat(2, 1fr);
             }
 
-            .pricing-grid {
-                grid-template-columns: 1fr;
-                max-width: 540px;
-            }
-
             .trust-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .billing-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
 
@@ -2037,18 +1758,6 @@
                 grid-template-columns: 1fr;
             }
 
-            .billing-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .billing-card {
-                padding: 26px 20px;
-            }
-
-            .pricing-card {
-                padding: 32px 24px;
-            }
-
             .final-cta-actions .button-secondary {
                 width: 100%;
             }
@@ -2108,11 +1817,8 @@
         body { background-image: linear-gradient(rgba(6,20,55,.34),rgba(6,20,55,.34)), radial-gradient(ellipse 65% 55% at 88% 18%,rgba(147,197,253,.5),transparent 70%), linear-gradient(125deg,#122874 0%,#1e40af 30%,#2563eb 58%,#60a5fa 82%,#93c5fd 100%); }
         h1 { background: none; color: #fff; -webkit-text-fill-color: currentColor; }
         .section-heading h2, .capability-intro h2, .conversation-intro h2, .demo-meta h3 { color: #fff; }
-        .section-subtitle, .section-kicker, .hero-copy, .hero-note, .eyebrow, .capability-intro p, .conversation-intro p, .demo-meta p, .pricing-disclaimers { color: #fff; }
-        .billing-card .section-kicker { color: var(--accent); }
+        .section-subtitle, .section-kicker, .hero-copy, .hero-note, .eyebrow, .capability-intro p, .conversation-intro p, .demo-meta p { color: #fff; }
         .demo-tabs { background: #eef5f5; max-width: 100%; } .demo-tab { min-width: 0; } .demo-tab span { color: #53676e; } .demo-tab.active span { color: #7dd3c0; }
-        .pricing-grid { grid-template-columns: minmax(0,1fr); max-width: 620px; margin-inline: auto; }
-        .pricing-heading { justify-content: center; text-align: center; }
         .monitoring-card { margin-top: 32px; } .monitoring-card .dashboard-details { margin-top: 16px; }
         .channel-description { color: #fff; line-height: 1.65; margin: 24px 0; max-width: 860px; }
         html[lang="fr"] .conversation-question::before { content: "Client"; }
@@ -2124,27 +1830,6 @@
         @media (max-width:1050px) and (min-width:721px) { .nav-wrap { flex-wrap: wrap; padding-block: 12px; gap: 14px; } .site-nav { order: 3; width: 100%; justify-content: center; margin: 0; } }
         @media (max-width:720px) { .nav-wrap { flex-wrap: wrap; gap: 10px; padding-block: 10px; position: relative; } .site-nav { top: 100%; } .nav-actions { flex-wrap: wrap; justify-content: flex-end; } .demo-tab { padding: 10px; font-size: 11px; } .final-cta-actions { width: 100%; } .final-cta { padding: 32px 22px; } .hero-content, .step, .capability { min-width: 0; } }
         @media (max-width:430px) { .nav-wrap { justify-content: center; } .nav-actions { width: 100%; justify-content: center; } #contact, .section { scroll-margin-top: 130px; } }
-        /* Compact single package: equal setup and monthly prices. */
-        #pricing .pricing-grid { max-width: 740px; }
-        #pricing .pricing-heading { margin-bottom: 30px; }
-        #pricing .pricing-card { padding: 28px; justify-content: flex-start; }
-        #pricing .pricing-desc { margin-bottom: 18px; color: #bfd8d3; }
-        .pricing-totals { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-bottom: 10px; padding: 18px; border: 1px solid rgba(94,234,212,.23); border-radius: 13px; background: rgba(94,234,212,.07); }
-        .pricing-total { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; min-width: 0; }
-        #pricing .pricing-total:first-child .pricing-amount { font-weight: 600; }
-        .pricing-structure { color: #bfd8d3; font-size: 12px; line-height: 1.55; margin: 0 0 20px; text-align: center; }
-        #pricing .pricing-amount { font-size: 34px; line-height: 1.1; }
-        .pricing-label { color: #a7e6d9; font-size: 13px; font-weight: 650; line-height: 1.4; }
-        #pricing .pricing-features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; flex-grow: 0; padding-top: 20px; margin-bottom: 24px; border-top: 1px solid rgba(94,234,212,.2); }
-        #pricing .pricing-feature { gap: 9px; min-width: 0; }
-        #pricing .pricing-disclaimers { margin: 14px 0 0; padding: 0; border: 0; border-radius: 0; background: none; backdrop-filter: none; color: #bfd8d3; font-size: 11.5px; line-height: 1.55; }
-        @media (max-width: 540px) {
-            #pricing .pricing-card { padding: 22px 18px; }
-            #pricing .pricing-features { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-top: 18px; margin-bottom: 20px; }
-            .pricing-totals { padding: 16px 12px; gap: 10px; }
-            #pricing .pricing-amount { font-size: 30px; }
-            .pricing-label { font-size: 12px; }
-        }
         .contact-heading { margin: 0 0 4px; color: #fff; font-size: 20px; letter-spacing: -.03em; }
         .contact-method { width: 100%; padding: 16px 18px; border: 1px solid rgba(255,255,255,.18); border-radius: 16px; background: rgba(255,255,255,.06); transition: background .2s; }
         .contact-method:hover { background: rgba(255,255,255,.1); }
@@ -2180,7 +1865,6 @@
             <nav class="site-nav" data-aria-copy="mainNavigation" aria-label="Main navigation">
                 <a href="#capabilities" data-copy="navProduct">Product</a>
                 <a href="#how-it-works" data-copy="navProcess">Process</a>
-                <a href="#pricing" data-copy="navPricing">Pricing</a>
                 <a href="#trust" data-copy="navTrust">Trust</a>
                 <a href="#faq" data-copy="navFaq">FAQ</a>
                 <a href="#contact" data-copy="navContact">Contact</a>
@@ -2297,7 +1981,7 @@
                     </div>
                 </div>
                 <article class="monitoring-card trust-card reveal"><h3  data-copy="dashboardTitle">Conversation Monitoring Dashboard</h3><p  data-copy="dashboardDescription">Stay informed with a dedicated dashboard where you can review customer conversations handled by your AI assistant. Conversations refresh automatically approximately every 7 seconds, helping you keep track of customer inquiries and order requests.</p><p class="dashboard-details" data-copy="dashboardDetails">Password-protected access • WhatsApp-style interface • Conversations organized by customer • Incoming and outgoing messages • Manual refresh. Read-only: you cannot send messages from this dashboard.</p></article>
-<p class="channel-description reveal" data-copy="channelDescription">Available for WhatsApp, with additional messaging channels and website integration options discussed during consultation. The package covers one agreed channel; additional integrations may require a separate quote.</p>
+<p class="channel-description reveal" data-copy="channelDescription">Available on WhatsApp. Additional messaging channels and website integration options can be discussed during consultation.</p>
 <div class="customization reveal">
                     <h3 data-copy="customizationTitle">Your agent, your way.</h3>
                     <p data-copy="customizationDescription">Choose its tone, response style, language, and behavior to match your brand — from brief and professional to friendly and conversational, tailored to your international customer base.</p>
@@ -2338,43 +2022,13 @@
                     <div class="step">
                         <span class="step-number">05</span>
                         <h3 data-copy="step5Title">Launch & Support</h3>
-                        <p data-copy="step5Description">After approval and final setup payment, your assistant launches on the agreed channel with standard support. Your setup fee includes the first 30 days of service from launch; monthly billing begins after those 30 days.</p>
+                        <p data-copy="step5Description">After you approve the assistant, we launch it on the agreed channel and provide ongoing support.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="section section-border" id="pricing">
-            <div class="shell">
-                <div class="section-heading reveal pricing-heading"><h2 data-copy="pricingTitle">Pricing</h2></div>
-                <div class="pricing-grid reveal">
-                    <div class="pricing-card featured">
-                        <div class="pricing-header">
-                            <h3 data-copy="packageTitle">AI Customer Assistant</h3>
-                            <p class="pricing-desc" data-copy="packageDescription">Answers customer questions using your business information, product or service details, FAQs, and policies.</p>
-                        </div>
-                        <div class="pricing-totals">
-                            <div class="pricing-total"><span class="pricing-amount" data-copy="packageSetup">$350</span><span class="pricing-label" data-copy="setupLabel">one-time setup</span></div>
 
-                            <div class="pricing-total"><strong class="pricing-amount" data-copy="packageMonthly">$99/month</strong></div>
-                        </div>
-                        <p class="pricing-structure" data-copy="pricingStructure">Your setup fee includes the first 30 days of service from launch. $99/month thereafter.</p>
-                        <ul class="pricing-features">
-                            <li class="pricing-feature"><span class="pricing-feature-icon" aria-hidden="true">✓</span><span data-copy="packageF1">Product &amp; service guidance</span></li>
-                            <li class="pricing-feature"><span class="pricing-feature-icon" aria-hidden="true">✓</span><span data-copy="packageF2">Customer details &amp; request collection</span></li>
-                            <li class="pricing-feature"><span class="pricing-feature-icon" aria-hidden="true">✓</span><span data-copy="packageF3">Customer confirmation before submission</span></li>
-                            <li class="pricing-feature"><span class="pricing-feature-icon" aria-hidden="true">✓</span><span data-copy="packageF4">Store owner notifications</span></li>
-                            <li class="pricing-feature"><span class="pricing-feature-icon" aria-hidden="true">✓</span><span data-copy="packageF5">Human escalation</span></li>
-                            <li class="pricing-feature"><span class="pricing-feature-icon" aria-hidden="true">✓</span><span data-copy="packageF6">Conversation monitoring dashboard</span></li>
-                            <li class="pricing-feature"><span class="pricing-feature-icon" aria-hidden="true">✓</span><span data-copy="packageF7">One messaging channel</span></li>
-                            <li class="pricing-feature"><span class="pricing-feature-icon" aria-hidden="true">✓</span><span data-copy="packageF8">Maintenance & standard support</span></li>
-                        </ul>
-                        <div class="pricing-action"><a class="button button-primary" href="#contact" data-copy="getStarted">Discuss your business</a></div>
-                        <p class="pricing-disclaimers" data-copy="pricingDisclaimers">Starting prices in USD. Final scope, usage limits, and any additional costs are agreed before purchase.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
 
         <section class="section section-border" id="industries">
             <div class="shell">
@@ -2387,7 +2041,7 @@
                 <div class="industries reveal">
 <article class="industry"><span class="industry-icon" aria-hidden="true">☕</span><h3 data-copy="industryRestaurant">Restaurants &amp; cafés</h3><p data-copy="industryRestaurantDescription">Menu questions, opening hours, and order inquiries — help customers decide before they visit or order.</p></article>
 <article class="industry"><span class="industry-icon" aria-hidden="true">🛍️</span><h3 data-copy="industryCurrent">Retail &amp; online stores</h3><p data-copy="industryCurrentDescription">Product questions, availability through configured data sources, and order requests — online or in store.</p></article>
-<article class="industry"><span class="industry-icon" aria-hidden="true">🚗</span><h3 data-copy="industryCarWash">Car washes &amp; auto services</h3><p data-copy="industryCarWashDescription">Explain service packages and pricing, answer common questions, and collect booking inquiries for your team.</p></article>
+<article class="industry"><span class="industry-icon" aria-hidden="true">🚗</span><h3 data-copy="industryCarWash">Car washes &amp; auto services</h3><p data-copy="industryCarWashDescription">Describe services, answer common questions, and collect booking inquiries for your team.</p></article>
 <article class="industry"><span class="industry-icon" aria-hidden="true">💬</span><h3 data-copy="industryOther">Your business</h3><p data-copy="industryOtherDescription">An assistant tailored to your information, services, and customer requests. We define the right workflows together.</p></article>
 </div><div class="industry-invitation reveal"><p data-copy="industryNote">Don’t see your industry? Let’s explore what an AI assistant could handle for your business.</p><a class="button button-secondary" href="#contact" data-copy="industryContact">Tell us about your business</a></div>
                 
@@ -2672,37 +2326,7 @@ Anything else I can help you with?</p></div>
             </div>
         </section>
 
-        <section class="section section-border" id="billing">
-            <div class="shell">
-                <div class="billing-card reveal">
-                    <p class="section-kicker" data-copy="billingKicker">Billing & payments</p>
-                    <h2 data-copy="billingTitle" style="font-size: clamp(26px, 3.2vw, 36px); margin-bottom: 8px;">Straightforward payment terms.</h2>
-                    <p class="billing-desc" data-copy="billingSubtitle" style="color: var(--muted); font-size: 14.5px; margin: 0 0 16px;">For the $350 setup package: $175 before development, $175 after testing and approval. Payment methods are confirmed in your proposal.</p>
-                    <div class="billing-grid">
-                        <div class="billing-item">
-                            <span class="billing-item-num">01</span>
-                            <h4 data-copy="billingItem1Title">Discuss & agree</h4>
-                            <p data-copy="billingItem1Desc">We review your requirements and provide a proposal with the scope, usage allowances, and fees.</p>
-                        </div>
-                        <div class="billing-item">
-                            <span class="billing-item-num">02</span>
-                            <h4 data-copy="billingItem2Title">50% to begin</h4>
-                            <p data-copy="billingItem2Desc">After scope agreement, pay $175 before we build and configure your customized assistant.</p>
-                        </div>
-                        <div class="billing-item">
-                            <span class="billing-item-num">03</span>
-                            <h4 data-copy="billingItem3Title">Test & approve</h4>
-                            <p data-copy="billingItem3Desc">Privately test the assistant and request agreed corrections. Pay the remaining $175 after approval and before production launch.</p>
-                        </div>
-                        <div class="billing-item">
-                            <span class="billing-item-num">04</span>
-                            <h4 data-copy="billingItem4Title">Launch & subscribe</h4>
-                            <p data-copy="billingItem4Desc">Your setup fee includes the first 30 days of service from launch. After that, the subscription is $99/month, billed in advance. Amounts reflect the starting package; your proposal confirms the agreed price.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+
 
         <section class="section section-border">
             <div class="shell final-cta reveal" id="contact">
@@ -2740,7 +2364,6 @@ Anything else I can help you with?</p></div>
                 <nav class="footer-links" data-aria-copy="footerNavigation" aria-label="Footer navigation">
                     <a href="#capabilities" data-copy="navProduct">Product</a>
                     <a href="#how-it-works" data-copy="navProcess">Process</a>
-                    <a href="#pricing" data-copy="navPricing">Pricing</a>
                     <a href="#trust" data-copy="navTrust">Trust</a>
                     <a href="#faq" data-copy="navFaq">FAQ</a>
                     <a href="#contact" data-copy="navContact">Contact</a>
@@ -2776,7 +2399,6 @@ Anything else I can help you with?</p></div>
     "en": {
         "navProduct": "Product",
         "navProcess": "Process",
-        "navPricing": "Pricing",
         "navTrust": "Trust",
         "navFaq": "FAQ",
         "navContact": "Contact",
@@ -2820,10 +2442,8 @@ Anything else I can help you with?</p></div>
         "step4Title": "Testing & Approval",
         "step4Description": "Privately test your customized assistant and request agreed adjustments. Approve it before paying the remaining setup balance.",
         "step5Title": "Launch & Support",
-        "step5Description": "After approval and final setup payment, your assistant launches on the agreed channel with standard support. Your setup fee includes the first 30 days of service from launch; monthly billing begins after those 30 days.",
-        "pricingTitle": "Pricing",
+        "step5Description": "After you approve the assistant, we launch it on the agreed channel and provide ongoing support.",
         "perMonth": "/ month",
-        "pricingDisclaimers": "Starting prices in USD. Final scope, usage limits, and any additional costs are agreed before purchase.",
         "industryKicker": "Who we help",
         "industryTitle": "Built for businesses like yours.",
         "liveDemo": "Live demo",
@@ -2871,17 +2491,6 @@ Anything else I can help you with?</p></div>
         "faq9A": "Cancellation terms and any notice period are discussed and included in your service agreement before you subscribe.",
         "faq10Q": "Can I test my customized AI assistant before launch?",
         "faq10A": "Yes. After the initial setup deposit, we'll configure your assistant and provide a private testing phase. You can review its performance and request agreed adjustments before paying the remaining setup balance and launching the service.",
-        "billingKicker": "Billing & payments",
-        "billingTitle": "Straightforward payment terms.",
-        "billingSubtitle": "For the $350 setup package: $175 before development, $175 after testing and approval. Payment methods are confirmed in your proposal.",
-        "billingItem1Title": "Discuss & agree",
-        "billingItem1Desc": "We review your requirements and provide a proposal with the scope, usage allowances, and fees.",
-        "billingItem2Title": "50% to begin",
-        "billingItem2Desc": "After scope agreement, pay $175 before we build and configure your customized assistant.",
-        "billingItem3Title": "Test & approve",
-        "billingItem3Desc": "Privately test the assistant and request agreed corrections. Pay the remaining $175 after approval and before production launch.",
-        "billingItem4Title": "Launch & subscribe",
-        "billingItem4Desc": "Your setup fee includes the first 30 days of service from launch. After that, the subscription is $99/month, billed in advance. Amounts reflect the starting package; your proposal confirms the agreed price.",
         "ctaTryTitle": "Want to try it yourself?",
         "ctaTryDescription": "Explore product questions and order requests in our free retail demo on WhatsApp. Private testing of your own customized assistant follows the setup deposit.",
         "ctaTitle": "Ready to build an agent for your business?",
@@ -2900,23 +2509,11 @@ Anything else I can help you with?</p></div>
         "getStarted": "Discuss your business",
         "watchDemo": "See a demo",
         "demoStoreNote": "Retail demo · ElectroMA. One example of a tailored assistant, not a limit on the businesses we serve.",
-        "channelDescription": "Available for WhatsApp, with additional messaging channels and website integration options discussed during consultation. The package covers one agreed channel; additional integrations may require a separate quote.",
+        "channelDescription": "Available on WhatsApp. Additional messaging channels and website integration options can be discussed during consultation.",
         "dashboardTitle": "Conversation Monitoring Dashboard",
         "dashboardDescription": "Stay informed with a dedicated dashboard where you can review customer conversations handled by your AI assistant. Conversations refresh automatically approximately every 7 seconds, helping you keep track of customer inquiries and order requests.",
         "dashboardDetails": "Password-protected access • WhatsApp-style interface • Conversations organized by customer • Incoming and outgoing messages • Manual refresh. Read-only: you cannot send messages from this dashboard.",
-        "packageTitle": "AI Customer Assistant",
-        "packageDescription": "Answers customer questions using your business information, product or service details, FAQs, and policies.",
-        "packageMonthly": "$99/month",
-        "packageSetup": "$350",
-        "packageF1": "Product & service guidance",
-        "packageF2": "Customer details & request collection",
-        "packageF3": "Customer confirmation before submission",
-        "packageF4": "Store owner notifications",
-        "packageF5": "Human escalation",
-        "packageF6": "Conversation monitoring dashboard",
-        "packageF7": "One messaging channel",
-        "packageF8": "Maintenance & standard support",
-        "packageMessage": "Hello, I'm interested in the OSADAagents AI Customer Assistant package. I'd like to discuss setting it up for my business.",
+        "contactMessage": "Hello, I'd like to discuss an AI assistant for my business.",
         "emailSubject": "OSADAagents — AI Customer Assistant inquiry",
         "openMenu": "Open menu",
         "closeMenu": "Close menu",
@@ -2926,12 +2523,10 @@ Anything else I can help you with?</p></div>
         "videoLabel": "OSADAagents demo video",
         "languageLabel": "Language",
         "homeLabel": "OSADAagents home",
-        "setupLabel": "one-time setup",
-        "pricingStructure": "Your setup fee includes the first 30 days of service from launch. $99/month thereafter.",
         "industryRestaurant": "Restaurants & cafés",
         "industryRestaurantDescription": "Menu questions, opening hours, and order inquiries — help customers decide before they visit or order.",
         "industryCarWash": "Car washes & auto services",
-        "industryCarWashDescription": "Explain service packages and pricing, answer common questions, and collect booking inquiries for your team.",
+        "industryCarWashDescription": "Describe services, answer common questions, and collect booking inquiries for your team.",
         "industryOther": "Your business",
         "industryOtherDescription": "An assistant tailored to your information, services, and customer requests. We define the right workflows together.",
         "industryNote": "Don’t see your industry? Let’s explore what an AI assistant could handle for your business.",
@@ -2947,7 +2542,6 @@ Anything else I can help you with?</p></div>
     "fr": {
         "navProduct": "Produit",
         "navProcess": "Processus",
-        "navPricing": "Tarifs",
         "navTrust": "Fiabilité",
         "navFaq": "FAQ",
         "navContact": "Contact",
@@ -2992,9 +2586,7 @@ Anything else I can help you with?</p></div>
         "step4Description": "Testez votre assistant personnalisé en privé et demandez les ajustements convenus. Validez-le avant de régler le solde de la configuration.",
         "step5Title": "Lancement & suivi",
         "step5Description": "Après validation et paiement du solde, votre assistant est lancé sur le canal convenu avec l’assistance standard. Les frais de configuration incluent les 30 premiers jours de service à compter du lancement ; la facturation mensuelle commence après ces 30 jours.",
-        "pricingTitle": "Tarifs",
         "perMonth": "/ mois",
-        "pricingDisclaimers": "Tarifs de départ en USD. Le périmètre final, les limites d’utilisation et les éventuels frais supplémentaires sont convenus avant l’achat.",
         "industryKicker": "Pour qui ?",
         "industryTitle": "Pensé pour les entreprises comme la vôtre.",
         "liveDemo": "Démo disponible",
@@ -3042,17 +2634,6 @@ Anything else I can help you with?</p></div>
         "faq9A": "Les conditions de résiliation et tout préavis sont discutés et inclus dans votre accord de service avant la souscription.",
         "faq10Q": "Puis-je tester mon assistant IA personnalisé avant son lancement ?",
         "faq10A": "Oui. Après le versement de l’acompte initial de configuration, nous configurerons votre assistant et organiserons une phase de tests privés. Vous pourrez évaluer ses performances et demander les ajustements convenus avant de régler le solde et de lancer le service.",
-        "billingKicker": "Facturation & paiements",
-        "billingTitle": "Des modalités de paiement transparentes.",
-        "billingSubtitle": "Pour une configuration à 350 $ : 175 $ avant le développement, puis 175 $ après tests et validation. Les moyens de paiement sont confirmés dans votre proposition.",
-        "billingItem1Title": "Échange et accord",
-        "billingItem1Desc": "Nous étudions vos besoins et fournissons une proposition précisant le périmètre, les volumes d’utilisation et les tarifs.",
-        "billingItem2Title": "50 % pour commencer",
-        "billingItem2Desc": "Après accord sur le périmètre, versez 175 $ avant la création et la configuration de votre assistant personnalisé.",
-        "billingItem3Title": "Tests et validation",
-        "billingItem3Desc": "Testez l’assistant en privé et demandez les corrections convenues. Réglez les 175 $ restants après validation et avant la mise en production.",
-        "billingItem4Title": "Lancement et abonnement",
-        "billingItem4Desc": "Les frais de configuration incluent les 30 premiers jours de service à compter du lancement. Ensuite, l’abonnement est de 99 $/mois, facturé d’avance. Ces montants correspondent au tarif de départ ; votre proposition confirme le prix convenu.",
         "ctaTryTitle": "Vous voulez l'essayer vous-même ?",
         "ctaTryDescription": "Découvrez les questions produits et les demandes de commande dans notre démo commerce gratuite sur WhatsApp. Les tests privés de votre assistant personnalisé suivent le versement de l’acompte.",
         "ctaTitle": "Prêt à créer un agent pour votre entreprise ?",
@@ -3075,19 +2656,7 @@ Anything else I can help you with?</p></div>
         "dashboardTitle": "Tableau de suivi des conversations",
         "dashboardDescription": "Suivez les échanges pris en charge par votre assistant IA dans un tableau de bord dédié. Les conversations s’actualisent automatiquement environ toutes les 7 secondes pour vous aider à suivre les questions des clients et les demandes de commande.",
         "dashboardDetails": "Accès protégé par mot de passe • Interface de type WhatsApp • Conversations classées par client • Messages reçus et envoyés • Actualisation manuelle. Consultation uniquement : vous ne pouvez pas envoyer de messages depuis ce tableau de bord.",
-        "packageTitle": "Assistant IA pour le service client",
-        "packageDescription": "Répond aux questions à partir des informations de votre entreprise, de vos produits ou services, de vos FAQ et conditions.",
-        "packageMonthly": "99 $/mois",
-        "packageSetup": "350 $",
-        "packageF1": "Conseils sur les produits et services",
-        "packageF2": "Coordonnées et demandes clients",
-        "packageF3": "Confirmation du client avant transmission",
-        "packageF4": "Notifications au propriétaire",
-        "packageF5": "Recours à une aide humaine",
-        "packageF6": "Tableau de suivi des conversations",
-        "packageF7": "Un canal de messagerie",
-        "packageF8": "Maintenance et assistance standard",
-        "packageMessage": "Bonjour, je suis intéressé(e) par le forfait Assistant IA pour le service client de OSADAagents. J’aimerais discuter de sa mise en place pour mon entreprise.",
+        "contactMessage": "Bonjour, je suis intéressé(e) par le forfait Assistant IA pour le service client de OSADAagents. J’aimerais discuter de sa mise en place pour mon entreprise.",
         "emailSubject": "OSADAagents — Demande concernant l’assistant IA",
         "openMenu": "Ouvrir le menu",
         "closeMenu": "Fermer le menu",
@@ -3097,12 +2666,10 @@ Anything else I can help you with?</p></div>
         "videoLabel": "Vidéo de démonstration OSADAagents",
         "languageLabel": "Langue",
         "homeLabel": "Accueil OSADAagents",
-        "setupLabel": "de configuration initiale",
-        "pricingStructure": "Les frais de configuration incluent les 30 premiers jours de service à compter du lancement. Puis 99 $/mois.",
         "industryRestaurant": "Restaurants & cafés",
         "industryRestaurantDescription": "Questions sur le menu, horaires et demandes de commande : aidez vos clients avant leur visite ou leur commande.",
         "industryCarWash": "Lavage & services automobiles",
-        "industryCarWashDescription": "Présentez vos prestations et tarifs, répondez aux questions et recueillez les demandes de réservation pour votre équipe.",
+        "industryCarWashDescription": "Présentez vos services, répondez aux questions et recueillez les demandes de réservation pour votre équipe.",
         "industryOther": "Votre entreprise",
         "industryOtherDescription": "Un assistant adapté à vos informations, vos services et aux demandes de vos clients. Nous définissons ensemble les processus appropriés.",
         "industryNote": "Votre secteur n’est pas affiché ? Voyons ensemble ce qu’un assistant IA pourrait prendre en charge pour votre entreprise.",
@@ -3198,7 +2765,7 @@ Anything else I can help you with?</p></div>
             document.querySelectorAll("[data-lang]").forEach((button) => {
                 button.classList.toggle("active", button.dataset.lang === lang);
             });
-            const message = encodeURIComponent(t.packageMessage);
+            const message = encodeURIComponent(t.contactMessage);
             document.querySelector("[data-business-whatsapp]").href = BUSINESS_WHATSAPP + "?text=" + message;
             document.querySelector("[data-agent-test-whatsapp]").href = BUSINESS_WHATSAPP + "?text=" + encodeURIComponent(t.agentTestMessage);
             const email = document.querySelector("[data-business-email]");
